@@ -1,0 +1,40 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+nav{
+     display: flex;
+    border: 1px solid black;
+    background-color: black;
+    justify-content: space-between;
+    height: 100px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    align-items: center;
+    z-index: 1000;
+}
+.logo, img{
+    height: 65px;
+    width: 100px;
+    padding: 2px;
+    object-fit: fill;
+    margin-left: 20px;
+}
+ul{
+    display: flex;
+    justify-content: right;
+    gap: 2rem;
+    margin: 0;
+    padding: 15px;
+}
+ul,a{
+    text-decoration: none;
+    color: white;
+}
+nav,ul,li{
+    list-style-type: none;
+    color: white;
+    font-weight: bold;
+}
+
